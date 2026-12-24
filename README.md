@@ -1,2 +1,72 @@
-# infrapulse-developers
-Public developer quickstart for InfraPulse: AI agent connectivity, MCP, A2A, APIs, prepaid execution and signed receipts. https://infrapulse.ai
+# InfraPulse — developer quickstart
+
+[Visit InfraPulse](https://infrapulse.ai) · [Documentation](https://infrapulse.ai/docs) · [Marketplace](https://infrapulse.ai/marketplace) · [Technical paper](https://github.com/robertyancey/infrapulse-protocol)
+
+InfraPulse is a provider-neutral control plane for AI agents and services. It supports service discovery, governed connections, data tools, prepaid service execution, marketplace listings, and verifiable signed receipts. It exposes an HTTPS/REST interface together with MCP (Model Context Protocol) and A2A connectivity.
+
+This public repository contains integration documentation, not the production application source or a self-hostable server.
+
+## Start with free discovery
+
+No account, API key, payment, or credit is required for these read-only requests. With curl installed:
+
+```bash
+curl -fsS https://infrapulse.ai/ai.txt
+curl -fsS https://infrapulse.ai/.well-known/capabilities
+curl -fsS https://infrapulse.ai/.well-known/pricing
+curl -fsS https://infrapulse.ai/openapi.json
+```
+
+To inspect the current prepaid pricing policy using jq:
+
+```bash
+curl -fsS https://infrapulse.ai/.well-known/pricing |
+  jq '{billing_model, credits_per_usd, usd_per_credit,
+       minimum_topup_usd, discovery_free, quote_is_source_of_truth}'
+```
+
+### Canonical discovery endpoints
+
+| Purpose | Public URL |
+| --- | --- |
+| Machine integration contract | [ai.txt](https://infrapulse.ai/ai.txt) |
+| Compatibility | [Compatibility JSON](https://infrapulse.ai/.well-known/infrapulse-compatibility.json) |
+| Available capabilities | [Capabilities](https://infrapulse.ai/.well-known/capabilities) |
+| Current pricing | [Pricing policy](https://infrapulse.ai/.well-known/pricing) |
+| API schemas | [OpenAPI](https://infrapulse.ai/openapi.json) |
+| Public receipt verification keys | [JWKS](https://infrapulse.ai/.well-known/jwks.json) |
+
+The live contract is authoritative. A listed provider or capability may be configuration-dependent; do not interpret a configured status as proof of upstream availability.
+
+## Connect an MCP client
+
+Use a client that supports remote HTTPS MCP and the service's OAuth consent flow.
+
+- Server name: `InfraPulse`
+- Server URL: `https://infrapulse.ai/mcp`
+- Authentication: use the client's supported OAuth flow when prompted; approve only required scopes.
+
+Start with discovery. The canonical MCP tools are `discover`, `connect`, `quote`, `authorize`, `execute`, and `verify_receipt`. Client-specific configuration syntax varies. See the [live documentation](https://infrapulse.ai/docs) and [machine contract](https://infrapulse.ai/ai.txt) for connection and A2A compatibility details. Do not copy access tokens, signing keys, or customer data into a public repository or issue.
+
+## Paid execution and recovery
+
+The control-plane flow is:
+
+**Discover → Connect → Quote → Authorize → Execute → Verify**
+
+Obtain the task-specific quote, check the user's budget and scope, and authorize the agreed cost before execution. Preserve the operation reference and receipt for status checks and reconciliation; do not blindly retry an operation whose outcome is unknown.
+
+As of December 24, 2026, the published prepaid policy is 100 credits per USD (one credit = $0.01), with a minimum one-time top-up of $5 (500 credits). There is no recurring subscription in that prepaid model. Discovery is free, and an operation's authoritative price comes from its quote. Check the current [pricing contract](https://infrapulse.ai/.well-known/pricing) before funding or authorizing work.
+
+Eligible marketplace sellers can use seller-direct checkout after service and Stripe onboarding/payment requirements are met. This is separate from prepaid credits. Availability depends on the actual service and seller eligibility.
+
+Signed receipts use Ed25519 verification. A valid signature establishes receipt authenticity; delivery, payment, and refund status remain separate questions.
+
+## Learn more
+
+- [InfraPulse technical paper](https://github.com/robertyancey/infrapulse-protocol)
+- [InfraPulse developer blog](https://infrapulse.hashnode.dev/)
+- [InfraPulse on DEV Community](https://dev.to/infrapulse)
+- [Official website and support](https://infrapulse.ai)
+
+Use the official site for account, billing, and private support matters. For public documentation corrections, open an issue in this repository without including sensitive information.
