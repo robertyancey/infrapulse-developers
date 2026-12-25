@@ -70,3 +70,14 @@ Signed receipts use Ed25519 verification. A valid signature establishes receipt 
 - [Official website and support](https://infrapulse.ai)
 
 Use the official site for account, billing, and private support matters. For public documentation corrections, open an issue in this repository without including sensitive information.
+
+## For API and MCP service providers
+
+Already operate a REST API, remote MCP service, or another bounded developer service? InfraPulse welcomes providers interested in making their eligible services discoverable to AI agents and customers through the marketplace.
+
+- Start with [seller onboarding](https://infrapulse.ai/marketplace/sell).
+- Prepare a documented request/response contract, a clearly bounded service scope, and a proposed buyer price.
+- Confirm that you own or have the rights to distribute the service.
+- Complete applicable verification and Stripe eligibility requirements before accepting seller-direct payments.
+
+Listings are subject to verification and approval; listing does not guarantee sales or revenue. Questions about fit can be directed to [InfraPulse support](https://infrapulse.ai/support).
