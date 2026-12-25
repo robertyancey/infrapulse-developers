@@ -81,3 +81,10 @@ Already operate a REST API, remote MCP service, or another bounded developer ser
 - Complete applicable verification and Stripe eligibility requirements before accepting seller-direct payments.
 
 Listings are subject to verification and approval; listing does not guarantee sales or revenue. Questions about fit can be directed to [InfraPulse support](https://infrapulse.ai/support).
+
+
+## Developer and seller tutorials
+
+- [How to sell your REST API to AI agents](sell-rest-api-to-ai-agents.md)
+- [How to connect an MCP client to InfraPulse](connect-mcp-server-to-infrapulse.md)
+- [How to monetize an API with Stripe Connect](monetize-api-stripe-connect.md)
