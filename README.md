@@ -1,5 +1,20 @@
 # InfraPulse — developer quickstart
 
+## Turn your existing API into revenue with InfraPulse
+
+Already operate a REST API or remote MCP service? Make an eligible service discoverable to AI agents and customers through the InfraPulse Marketplace.
+
+1. Connect a service you own or have the rights to distribute; prepare a documented request/response contract and bounded scope.
+2. Set your own buyer price.
+3. Complete technical verification, marketplace approval, and Stripe onboarding.
+4. Receive Stripe payouts after eligible, completed customer purchases.
+
+[Start selling](https://infrapulse.ai/marketplace/sell) · [Watch the 34-second seller introduction](https://youtube.com/shorts/Fjh1R9XTZYM) · [Read the seller integration guide](sell-rest-api-to-ai-agents.md)
+
+Listings and payouts are subject to eligibility, verification, applicable fees and terms. Sales and revenue are not guaranteed.
+
+[Try free API discovery in Postman](https://www.postman.com/robertyancey-768504/infrapulse-public-api-discovery/overview).
+
 [Visit InfraPulse](https://infrapulse.ai) · [Documentation](https://infrapulse.ai/docs) · [Marketplace](https://infrapulse.ai/marketplace) · [Technical paper](https://github.com/robertyancey/infrapulse-protocol)
 
 InfraPulse is a provider-neutral control plane for AI agents and services. It supports service discovery, governed connections, data tools, prepaid service execution, marketplace listings, and verifiable signed receipts. It exposes an HTTPS/REST interface together with MCP (Model Context Protocol) and A2A connectivity.
