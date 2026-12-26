@@ -1,5 +1,19 @@
 # InfraPulse — developer quickstart
 
+## Create an InfraPulse account and start as a user
+
+You do not need to sell an API to benefit from InfraPulse. Individuals, developers and companies can use a customer account for useful data tasks, private project records and controlled AI service purchases.
+
+**[Create or sign into your customer account](https://infrapulse.ai/sign-in)** · [Visit InfraPulse](https://infrapulse.ai)
+
+- **Individuals and developers:** convert, validate, clean, compare or inspect small JSON/CSV datasets in the signed-in [browser-local data workbench](https://infrapulse.ai/data-services); raw data is not uploaded by those tools.
+- **Companies:** keep approved project instructions and reusable records in your [Private Repository](https://infrapulse.ai/repository), and retrieve them for authorized workflows. You control which records to save; this is not automatic chat memory.
+- **AI users:** [Connect a supported AI client](https://infrapulse.ai/dashboard/connect-ai); discover services, review task-specific quotes, authorize the cost, and verify signed receipts after supported paid operations.
+- **Buyers:** browse [marketplace offers](https://infrapulse.ai/marketplace) when available or fund supported prepaid execution in Billing & Credits. Adding credits is a separate choice (minimum $5 for 500 credits); discovery is free and the quote determines paid task cost.
+
+Start with a small project: validate a sample inventory CSV, store the report instructions privately, then connect an AI client and request a quote for an available task if needed. No seller onboarding or purchase is necessary just to create an account. Provider availability and feature requirements vary.
+
+
 ## Turn your existing API into revenue with InfraPulse
 
 Already operate a REST API or remote MCP service? Make an eligible service discoverable to AI agents and customers through the InfraPulse Marketplace.
