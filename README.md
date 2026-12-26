@@ -103,3 +103,17 @@ Listings are subject to verification and approval; listing does not guarantee sa
 - [How to sell your REST API to AI agents](sell-rest-api-to-ai-agents.md)
 - [How to connect an MCP client to InfraPulse](connect-mcp-server-to-infrapulse.md)
 - [How to monetize an API with Stripe Connect](monetize-api-stripe-connect.md)
+
+
+## Use the Private Repository to give your AI better context
+
+You can use InfraPulse’s Private Repository without becoming a marketplace seller. Save project instructions, research notes, approved facts, structured records and previous results. Retrieve relevant records with authorized access, then provide the context to your AI or authorize supported access when appropriate. This can reduce repeated explanations and help workflows remain consistent across sessions.
+
+1. Sign in at [InfraPulse](https://infrapulse.ai).
+2. Open the Private Repository and deliberately save the records you want to keep.
+3. Update the record as decisions and results change.
+4. Retrieve the relevant saved context for your next AI task. Review important outputs and avoid storing secrets or unnecessary sensitive information.
+
+The repository does not automatically preserve every chat, restore a model’s identity, or change the underlying model’s intelligence.
+
+[Watch the new 34-second context Short](https://youtube.com/shorts/bP-KDo4TYKE) · [Repository walkthrough](https://youtu.be/O-QeN7w00Ms) · [Example workflow and prompt](https://infrapulse.hashnode.dev/give-your-ai-a-reliable-starting-point-save-and-reuse-project-context)
