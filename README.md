@@ -117,3 +117,26 @@ You can use InfraPulse’s Private Repository without becoming a marketplace sel
 The repository does not automatically preserve every chat, restore a model’s identity, or change the underlying model’s intelligence.
 
 [Watch the new 34-second context Short](https://youtube.com/shorts/bP-KDo4TYKE) · [Repository walkthrough](https://youtu.be/O-QeN7w00Ms) · [Example workflow and prompt](https://infrapulse.hashnode.dev/give-your-ai-a-reliable-starting-point-save-and-reuse-project-context)
+
+
+## Pay for an AI inference task
+
+AI inference means sending a prompt or another supported input to an AI model and receiving its output. InfraPulse's prepaid workflow supports qualified, available inference operations with task-specific cost controls.
+
+1. Sign in at [InfraPulse](https://infrapulse.ai) and add prepaid credits in the billing area. The published minimum is **$5 for 500 credits** (100 credits per USD).
+2. Connect an authorized AI client or agent. Discover providers and supported operations for free. The public pricing contract currently reports the server-managed OpenAI route as configured; other routes may require credentials, configuration or an eligible verified offer. Configuration alone does not establish upstream health or execution.
+3. Request a task-specific quote and review the cost and scope before approving. Inference costs vary by task and provider.
+4. Authorize within the available balance, then execute the matching operation. The canonical paid flow reserves credits, settles the actual cost, and releases unused reserved credits or returns the reservation on qualifying failure.
+5. Keep the operation reference and signed receipt. Inspect the output and verify the receipt instead of blindly retrying an uncertain outcome.
+
+Example: request a quote to summarize a short, non-sensitive document using a supported text-inference route. Review the quote before authorizing paid execution. This is an illustration, not a real payment or guaranteed model choice.
+
+Inspect current provider statuses without funding an account:
+
+```bash
+curl -fsS https://infrapulse.ai/.well-known/pricing |
+  jq '{credits_per_usd, minimum_topup_usd, quote_is_source_of_truth,
+       providers: [.provider_registry.providers[] | {id, status}]}'
+```
+
+[Current machine-readable pricing](https://infrapulse.ai/.well-known/pricing) · [Documentation](https://infrapulse.ai/docs) · [Try free discovery in Postman](https://www.postman.com/robertyancey-768504/infrapulse-public-api-discovery/overview).
